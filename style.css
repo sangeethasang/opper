@@ -1,6 +1,9 @@
-th{ 
-    background-color: blue;
+
+@import url('https://fonts.googleapis.com/css2?family=Merienda:wght@300..900&display=swap');
+
+.oper th{
+    background-color: #0b5c84;
 }
-thead{
-    background-color: aqua;
+h3{
+    font-family: "Merienda", cursive;
 }
